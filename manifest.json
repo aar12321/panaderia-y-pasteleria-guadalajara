@@ -1,0 +1,37 @@
+{
+  "business": "Panaderia y Pasteleria Guadalajara",
+  "vertical": "bakery",
+  "category": "Panaderia",
+  "city": "Visalia CA",
+  "slug": "panaderia-y-pasteleria-guadalajara",
+  "art_direction": "Ink + marigold panaderia; concha-inspired warmth",
+  "theme_key": "ink-marigold",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#141210",
+    "paper": "#FFFCFA",
+    "accent": "#F0A202",
+    "secondary": "#E85D4C"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(559) 731-9100",
+    "address": "1737 W Caldwell Ave Ste C, Visalia CA 93277",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
